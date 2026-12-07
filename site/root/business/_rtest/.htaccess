@@ -1,0 +1,8 @@
+# 一時的なテスト用（aoharu-intern.worcry.com 301の事前確認）。確認後にディレクトリごと削除する。
+# AWS経由（aoharu-intern.com）の中継には X-Amzn-Trace-Id が付き、直アクセスには付かないことを利用して、直アクセスだけを転送する。
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^aoharu-intern\.worcry\.com$ [NC]
+RewriteCond %{HTTP:X-Amzn-Trace-Id} ^$
+RewriteRule ^(.*)$ https://aoharu-intern.com/business/_rtest/$1 [R=302,L,E=AOH_REDIR:1]
+Header always set Cache-Control "no-store" env=AOH_REDIR
+Header always set X-Accel-Expires "0" env=AOH_REDIR
