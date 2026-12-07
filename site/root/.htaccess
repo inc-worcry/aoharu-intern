@@ -1,0 +1,26 @@
+# aoharu-intern.worcry.com → aoharu-intern.com の転送（2026-12-07）
+# aoharu-intern.com（AWS）は同じこのフォルダを Host: aoharu-intern.worcry.com のまま中継している。
+# ホスト名だけで転送すると無限ループになるので、AWSが付ける X-Amzn-Trace-Id がない直アクセスだけを転送する。
+# まず302で入れて確認し、問題がなければ R=301 に変える。
+# 転送しないもの：/img/・/og.png・favicon などルート直下のファイル（/business がこのドメインから読んでいる）、/pool/（relay.html がフォーム中継に使われている）、/meta/・/onboarding/（新ドメインに対応ページなし）
+RewriteEngine On
+
+RewriteCond %{HTTP_HOST} ^aoharu-intern\.worcry\.com$ [NC]
+RewriteCond %{HTTP:X-Amzn-Trace-Id} ^$
+RewriteRule ^(index\.html)?$ https://aoharu-intern.com/business [R=302,L,E=AOH_REDIR:1]
+
+RewriteCond %{HTTP_HOST} ^aoharu-intern\.worcry\.com$ [NC]
+RewriteCond %{HTTP:X-Amzn-Trace-Id} ^$
+RewriteRule ^(business|long-intern|shinsotsu|shinsotsu-re|student|rpo|for-students)(/index\.html|/)?$ https://aoharu-intern.com/$1 [R=302,L,E=AOH_REDIR:1]
+
+RewriteCond %{HTTP_HOST} ^aoharu-intern\.worcry\.com$ [NC]
+RewriteCond %{HTTP:X-Amzn-Trace-Id} ^$
+RewriteRule ^(business|long-intern|shinsotsu|shinsotsu-re|student|rpo|for-students)/(.+)$ https://aoharu-intern.com/$1/$2 [R=302,L,E=AOH_REDIR:1]
+
+RewriteCond %{HTTP_HOST} ^aoharu-intern\.worcry\.com$ [NC]
+RewriteCond %{HTTP:X-Amzn-Trace-Id} ^$
+RewriteRule ^scout/?$ https://aoharu-intern.com/rpo [R=302,L,E=AOH_REDIR:1]
+
+# 転送の応答をXserverのキャッシュ（Xアクセラレータ）に残さない（残るとAWS経由にも転送が返りループする）
+Header always set Cache-Control "no-store" env=AOH_REDIR
+Header always set X-Accel-Expires "0" env=AOH_REDIR
