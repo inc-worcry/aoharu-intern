@@ -24,3 +24,9 @@ RewriteRule ^scout/?$ https://aoharu-intern.com/rpo [R=302,L,E=AOH_REDIR:1]
 # 転送の応答をXserverのキャッシュ（Xアクセラレータ）に残さない（残るとAWS経由にも転送が返りループする）
 Header always set Cache-Control "no-store" env=AOH_REDIR
 Header always set X-Accel-Expires "0" env=AOH_REDIR
+
+# aoharu-intern.com/business/ 配下から、ルート直下の画像・favicon・OG画像を読めるようにする（2026-12-07）
+# aoharu-intern.com は /business/ 配下だけをこのフォルダへ中継しているため、/business/img/〜 などを /img/〜 に内部で付け替える（転送ではない）。
+# 直アクセスで /business/img/〜 に来た場合は、上の転送ルールで先に aoharu-intern.com へ302される。
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^business/(img/.+|favicon\.svg|favicon\.ico|favicon-32\.png|favicon-192\.png|apple-touch-icon\.png|og\.png)$ /$1 [L]
