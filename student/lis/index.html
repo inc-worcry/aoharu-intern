@@ -188,7 +188,7 @@ header{
 .cap .cap-k{display:block;font-weight:800;font-size:12px;letter-spacing:.18em;color:var(--blue);text-transform:uppercase;margin-bottom:5px}
 .cap .cap-sub{display:block;font-size:13px;color:var(--muted);margin-top:7px}
 .fv-carousel .cap .smp{font-size:11px;font-weight:700;color:#fff;background:var(--blue-soft);padding:2px 8px;border-radius:6px}
-.carousel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 22px 26px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.carousel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x proximity;padding:6px 22px 26px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 .carousel::-webkit-scrollbar{display:none}
 .slide{
   flex:0 0 300px;scroll-snap-align:start;background:var(--paper);border:1px solid var(--line);
@@ -672,7 +672,7 @@ body{font-family:"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans",sans
 .whatis .wrap,.hk-sec .wrap{max-width:calc(var(--content) + 44px)!important}
 .gs-grid,.hk-sec .hk-table,.hk-sec .hk-foot,.ba-grid,.r2grid,.faq-list,.flow,.benefit-list,.def-note,.cmp-grid{max-width:100%}
 .fv-carousel .cap{max-width:calc(var(--content) + 44px)}
-.carousel{padding-left:max(22px,calc((100vw - var(--content)) / 2));scroll-padding-left:max(22px,calc((100vw - var(--content)) / 2))}
+.carousel{padding-left:22px;padding-right:22px;scroll-padding-left:22px;justify-content:safe center}
 .closing .regret{max-width:100%;text-align:center}
 /* 4) 追従CTA（860px以下） */
 @media(max-width:860px){
