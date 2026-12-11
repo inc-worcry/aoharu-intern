@@ -19,6 +19,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/student/images/fv-test5-poster.jpg" fetchpriority="high">
 <title>大学1・2年生特化の長期インターン紹介｜AOHARUインターン</title>
 <meta name="description" content="大学1・2年生向けの長期インターン紹介サービス。未経験OK・給与あり。専任アドバイザーが無料でサポート。まずはLINEで気軽に相談できます。">
 <meta property="og:title" content="大学1・2年生特化の長期インターン紹介｜AOHARUインターン">
@@ -796,7 +797,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- ======================= HERO (First View) ======================= -->
 <!-- FV（test5） -->
 <section class="fvx fvx5">
-  <video class="fvx-img" src="/student/images/fv-test5.mp4" poster="/student/images/fv-test5-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+  <video id="fvVideo" class="fvx-img" poster="/student/images/fv-test5-poster.jpg" muted loop playsinline preload="none" aria-hidden="true"><source src="/student/images/fv-test5.mp4" type="video/mp4"></video>
   <div class="wrap fvx-in">
     <span class="hero-eyebrow">大学1・2年生特化<b>長期インターン</b>サービス</span>
     <h1 class="fvx-copy"><span class="l1">やりたいことは、<br>まだ見えなくていい。</span><span class="l2">見えてくるのは、<br class="spbr">動き出してから。</span></h1>
@@ -804,6 +805,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="hero-cta-wrap"><a class="cta" href="https://s.lmes.jp/landing-qr/2008019424-482x88yd?uLand=e3Ql8D" data-cta="hero"><span class="cta-main"><span class="lbadge">LINE</span>話を聞いてみる</span><small>無料・登録1分／面談は希望者だけ</small></a></div>
   </div>
 </section>
+
+<!-- ======================= SEARCH-INTENT INTRO (Gリス検索意図向け) ======================= -->
+<style>
+.isrch{padding:clamp(26px,5vw,46px) 0}
+.isrch .sec-head{margin-bottom:18px}
+.isrch-grid{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:720px}
+.isrch-grid li{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #E6ECF5;border-radius:14px;padding:16px 18px;box-shadow:0 2px 10px rgba(35,58,99,.05)}
+.isrch-ic{font-size:1.5rem;line-height:1.1;flex:none}
+.isrch-grid b{color:#233A63}
+.isrch-grid .sub{display:block;color:#5B6473;font-size:.85rem;margin-top:4px;line-height:1.5}
+@media(max-width:640px){.isrch-grid{grid-template-columns:1fr}}
+</style>
+<section class="isrch"><div class="wrap" style="max-width:820px">
+  <div class="sec-head"><span class="sec-kicker">For You</span><h2 class="sec-title">大学1・2年生のための、<span class="mark">長期インターンの探し方</span></h2>
+  <p class="lead-center">「何がしたいか、まだ分からない」——それで大丈夫。AOHARUは、<b style="color:var(--blue)">授業・サークル・バイトと両立できる長期インターン求人</b>を、あなたに合わせて紹介します。まずはLINEで、“動き出す一歩”から。</p></div>
+  <ul class="isrch-grid">
+    <li><span class="isrch-ic">🔍</span><div><b>長期インターンの探し方</b>が分からなくてもOK<span class="sub">専任アドバイザーが一緒に探します</span></div></li>
+    <li><span class="isrch-ic">📅</span><div><b>授業・サークル・バイトと両立できる</b>長期インターン求人<span class="sub">週1・授業後だけでもOK</span></div></li>
+    <li><span class="isrch-ic">💼</span><div><b>自分に合った職種・仕事</b>が見つかる<span class="sub">営業だけじゃなく、SNS運用／マーケ／企画／広報 など</span></div></li>
+    <li><span class="isrch-ic">🎓</span><div><b>大学1・2年生の今から</b>、何を準備すればいいかを一緒に整理<span class="sub">就活を見据えた逆算で</span></div></li>
+  </ul>
+</div></section>
 
 <!-- ======================= FV CAROUSEL (sample) ======================= -->
 <!-- CAROUSEL -->
@@ -976,5 +999,6 @@ document.addEventListener('click', function(e){
   });
 })();
 </script>
+<script>/*__heroVideoDefer*/addEventListener("load",function(){var v=document.getElementById("fvVideo");if(!v)return;var go=function(){try{v.play().catch(function(){});}catch(e){}};if("requestIdleCallback"in window){requestIdleCallback(go,{timeout:1500});}else{setTimeout(go,300);}});</script>
 </body>
 </html>
