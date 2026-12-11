@@ -19,6 +19,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/student/images/fv-test5-poster.jpg" fetchpriority="high">
+<style>@media(min-width:940px){.carousel{justify-content:safe center;padding-left:22px;scroll-padding-left:22px}}</style>
 <title>大学1・2年生特化の長期インターン紹介｜AOHARUインターン</title>
 <meta name="description" content="大学1・2年生向けの長期インターン紹介サービス。未経験OK・給与あり。専任アドバイザーが無料でサポート。まずはLINEで気軽に相談できます。">
 <meta property="og:title" content="大学1・2年生特化の長期インターン紹介｜AOHARUインターン">
@@ -795,7 +797,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- ======================= HERO (First View) ======================= -->
 <!-- FV（test5） -->
 <section class="fvx fvx5">
-  <video class="fvx-img" src="/student/images/fv-test5.mp4" poster="/student/images/fv-test5-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
+  <video id="fvVideo" class="fvx-img" poster="/student/images/fv-test5-poster.jpg" muted loop playsinline preload="none" aria-hidden="true"><source src="/student/images/fv-test5.mp4" type="video/mp4"></video>
   <div class="wrap fvx-in">
     <span class="hero-eyebrow">大学1・2年生特化<b>長期インターン</b>サービス</span>
     <h1 class="fvx-copy"><span class="l1">やりたいことは、<br>まだ見えなくていい。</span><span class="l2">見えてくるのは、<br class="spbr">動き出してから。</span></h1>
@@ -824,7 +826,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <img src="/student/images/ToC_LP_Ver_392_x_265_px_4.webp" alt="" loading="lazy" width="392" height="265">
       <div class="body"><span class="tag">マーケティング</span><h4>「わからない」「不安」が、自信に変わるまで</h4><p>地方私立大学 2年・Cさん</p><p class="detail" hidden>始める前、一番不安だったのは「フルリモートってどんな感じなんだろう」ということでした。条件が合う会社を選びましたが、最初は何をどうすればいいのかわからなかったです。それでも、「要件を確認してから動く」「少し進めたら一度見てもらう」を繰り返すうちに少しずつ動けるようになりました。また、社内の方も優しく、「エンジニアに興味がある」と言えばその話を、「カフェに関わりたい」と言えば広告の視点から話を聞かせてくれました。一対一のMTGを重ねる中で、ぼんやりしていた自分の考えがはっきりしてきた感覚があります。インターンを始めてから、ちょっぴり自信がついたように感じます。</p></div>
     </div>
-    <div class="slide" aria-hidden="true">
+<div class="slide">
+      <img src="/student/images/ToC_LP_Ver_392_x_265_px_5.webp" alt="" width="392" height="265" loading="lazy">
+      <div class="body"><span class="tag">営業</span><h4>「とりあえずやってみる」で踏み出した一歩</h4><p>立正大学 2年・Y.Iさん</p><p class="detail" hidden>「このまま大学生活を過ごしたら、将来やりたいことが見つからないな」——そんな思いから、“とりあえずやってみる”で長期インターンに踏み出しました。高校まで野球に打ち込んできた分、最初は不安だらけ。営業が全然うまくいかず「向いてないかも」と落ち込むこともありました。それでも先輩に「どうやったら次成功するかな」と一緒に考えてもらいながら続けるうちに、少しずつ手応えが出てきて、「やってみて分かることが絶対ある」と思えるように。動き出す前の自分とは、見える景色が変わりました。</p></div>
+    </div>
+        <div class="slide" aria-hidden="true">
       <img src="/student/images/ToC_LP_Ver_392_x_265_px.webp" alt="" loading="lazy" width="392" height="265">
       <div class="body"><span class="tag">営業</span><h4>「向いてないかも」から2年、見えた景色</h4><p>早稲田大学 3年・Oさん</p><p class="detail" hidden>1年生で始めたインターン、最初の1年は正直うまくいきませんでした。企画の仕事で成果が出ず、「向いてないかも」と何度も思ったほどです。それでも2年生で営業・インサイドセールスに切り替えてから、少しずつ気持ちが前向きになりました。25社との面接に同行するうちに、自分がどんな仕事で成果を出せるのか、どんな環境なら気持ちよく働けるのかが見えてきたんです。就活の面接で「なぜ営業を選んだのか」と聞かれても、企画で感じた違和感と、営業に転換してからの手応えを具体的に話せる。それが一番の財産だと思います。インターンをやっていない友達と話すと、自信のつき方が全然違うと感じます。</p></div>
     </div>
@@ -959,5 +965,6 @@ document.addEventListener('click', function(e){
   });
 })();
 </script>
+<script>/*__heroVideoDefer*/addEventListener("load",function(){var v=document.getElementById("fvVideo");if(!v)return;var go=function(){try{v.play().catch(function(){});}catch(e){}};if("requestIdleCallback"in window){requestIdleCallback(go,{timeout:1500});}else{setTimeout(go,300);}});</script>
 </body>
 </html>
