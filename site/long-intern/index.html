@@ -1807,7 +1807,7 @@ body{line-height:1.7}
           <div class="hfc-sub"><span class="nw">お問い合わせはこちら</span><span class="hfc-sep"> / </span><span class="nw">1営業日以内に返信</span></div>
         </div>
       </div>
-      <form class="hfc-body" action="https://script.google.com/macros/s/AKfycbz5E_ewxy_QKq2I-371XIIGuBL-8TO465xl8gb-TywnUp7tb_CLSe1Y8FYU8NFoe8icOQ/exec" method="POST" data-gas="1"><div class="ao-hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div><input type="hidden" name="_form" value="FVフォーム">
+      <form class="hfc-body" action="https://script.google.com/macros/s/AKfycbz5E_ewxy_QKq2I-371XIIGuBL-8TO465xl8gb-TywnUp7tb_CLSe1Y8FYU8NFoe8icOQ/exec" method="POST" data-gas="1"><div class="ao-hp" aria-hidden="true"><input type="text" name="ao_hp_k7" data-1p-ignore data-lpignore="true" data-bwignore data-form-type="other" tabindex="-1" autocomplete="off"></div><input type="hidden" name="_form" value="FVフォーム">
         <div class="hfc-row2">
           <div class="hfc-fl"><label>会社名</label><input class="hfc-fi" type="text" name="会社名" placeholder="株式会社○○" required></div>
           <div class="hfc-fl"><label>お名前</label><input class="hfc-fi" type="text" name="お名前" placeholder="山田 太郎" required></div>
@@ -2171,7 +2171,7 @@ body{line-height:1.7}
   <circle cx="128" cy="142" r="1.6" fill="#fff"/>
   <path d="M104,161 Q112,168 120,161" fill="none" stroke="#233A63" stroke-width="3" stroke-linecap="round"/>
 </svg></div>
-    <form class="cta-form" action="https://script.google.com/macros/s/AKfycbz5E_ewxy_QKq2I-371XIIGuBL-8TO465xl8gb-TywnUp7tb_CLSe1Y8FYU8NFoe8icOQ/exec" method="POST" data-gas="1"><div class="ao-hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div><input type="hidden" name="_form" value="CTAフォーム">
+    <form class="cta-form" action="https://script.google.com/macros/s/AKfycbz5E_ewxy_QKq2I-371XIIGuBL-8TO465xl8gb-TywnUp7tb_CLSe1Y8FYU8NFoe8icOQ/exec" method="POST" data-gas="1"><div class="ao-hp" aria-hidden="true"><input type="text" name="ao_hp_k7" data-1p-ignore data-lpignore="true" data-bwignore data-form-type="other" tabindex="-1" autocomplete="off"></div><input type="hidden" name="_form" value="CTAフォーム">
       <div class="fl2">
         <div class="fl"><label>会社名</label><input class="fi" type="text" name="会社名" placeholder="株式会社○○" required></div>
         <div class="fl"><label>お名前</label><input class="fi" type="text" name="お名前" placeholder="山田 太郎" required></div>
@@ -2261,7 +2261,7 @@ body{line-height:1.7}
     <button class="iq-close" type="button" onclick="closeIqModal()" aria-label="閉じる">×</button>
     <div class="iq-ttl" id="iq-modal-ttl">お問い合わせ</div>
     <div class="iq-sub">1営業日以内に<wbr>ご連絡します。<wbr>お気軽に<wbr>どうぞ。</div>
-    <form class="iq-form" action="https://script.google.com/macros/s/AKfycbz5E_ewxy_QKq2I-371XIIGuBL-8TO465xl8gb-TywnUp7tb_CLSe1Y8FYU8NFoe8icOQ/exec" method="POST" data-gas="1"><div class="ao-hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div><input type="hidden" name="_form" value="ポップアップフォーム">
+    <form class="iq-form" action="https://script.google.com/macros/s/AKfycbz5E_ewxy_QKq2I-371XIIGuBL-8TO465xl8gb-TywnUp7tb_CLSe1Y8FYU8NFoe8icOQ/exec" method="POST" data-gas="1"><div class="ao-hp" aria-hidden="true"><input type="text" name="ao_hp_k7" data-1p-ignore data-lpignore="true" data-bwignore data-form-type="other" tabindex="-1" autocomplete="off"></div><input type="hidden" name="_form" value="ポップアップフォーム">
       <div class="iq-row2">
         <div class="iq-fl"><label>会社名</label><input class="iq-fi" type="text" name="会社名" placeholder="株式会社○○" required></div>
         <div class="iq-fl"><label>お名前</label><input class="iq-fi" type="text" name="お名前" placeholder="山田 太郎" required></div>
@@ -2490,8 +2490,8 @@ document.addEventListener('click',function(e){
   var s=document.createElement('script'); s.src='https://www.google.com/recaptcha/api.js?render='+K; s.async=true; document.head.appendChild(s);
   window.aoSpam=function(form){
     var w='';
-    if(form&&form.querySelector('[name="website"]')) w=form.querySelector('[name="website"]').value;
-    else document.querySelectorAll('[name="website"]').forEach(function(i){ if(i.value) w=i.value; });
+    if(form&&form.querySelector('[name="ao_hp_k7"]')) w=form.querySelector('[name="ao_hp_k7"]').value;
+    else document.querySelectorAll('[name="ao_hp_k7"]').forEach(function(i){ if(i.value) w=i.value; });
     var o={_e:String(Date.now()-t0), website:w, 'g-recaptcha-response':''};
     return new Promise(function(res){
       if(!window.grecaptcha||!grecaptcha.ready) return res(o);

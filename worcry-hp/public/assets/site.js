@@ -225,6 +225,8 @@
       btn.disabled = true; btn.textContent = '送信しています…';
       try {
         const body = new URLSearchParams(new FormData(form));
+        // おとり欄は自動入力が反応しない名前（ao_hp_k7）にし、GASへは従来どおり website として渡す（2026-12-13 自動入力で本物の問い合わせが落ちた件）
+        body.set('website', (form.elements.ao_hp_k7 && form.elements.ao_hp_k7.value) || ''); body.delete('ao_hp_k7');
         body.set('_e', String(Date.now() - shownAt));
         body.set('g-recaptcha-response', await rcToken());
         await fetch(url, { method: 'POST', mode: 'no-cors', body });

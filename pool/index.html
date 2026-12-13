@@ -632,7 +632,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="form-badge"><span><b>30秒</b>のかんたん入力で、サービス資料をお届けします</span></div>
         <div class="pbar"><i id="pbar"></i></div>
         <div class="pstep-lbl" id="pstepLbl">1 / 5</div>
-        <form id="leadForm" autocomplete="on" novalidate><div class="ao-hp" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
+        <form id="leadForm" autocomplete="on" novalidate><div class="ao-hp" aria-hidden="true"><input type="text" name="ao_hp_k7" data-1p-ignore data-lpignore="true" data-bwignore data-form-type="other" tabindex="-1" autocomplete="off"></div>
           <div class="fstep on" data-step="1">
             <label for="role">あなたの役職を選択してください</label>
             <select id="role" name="role" required>
@@ -964,8 +964,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   var s=document.createElement('script'); s.src='https://www.google.com/recaptcha/api.js?render='+K; s.async=true; document.head.appendChild(s);
   window.aoSpam=function(form){
     var w='';
-    if(form&&form.querySelector('[name="website"]')) w=form.querySelector('[name="website"]').value;
-    else document.querySelectorAll('[name="website"]').forEach(function(i){ if(i.value) w=i.value; });
+    if(form&&form.querySelector('[name="ao_hp_k7"]')) w=form.querySelector('[name="ao_hp_k7"]').value;
+    else document.querySelectorAll('[name="ao_hp_k7"]').forEach(function(i){ if(i.value) w=i.value; });
     var o={_e:String(Date.now()-t0), website:w, 'g-recaptcha-response':''};
     return new Promise(function(res){
       if(!window.grecaptcha||!grecaptcha.ready) return res(o);
