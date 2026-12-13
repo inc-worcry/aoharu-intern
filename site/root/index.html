@@ -350,6 +350,9 @@ h1,h2,h3{text-wrap:balance}
 .modal-send{width:100%;border:0;background:var(--sky);color:var(--white);font-family:inherit;font-size:15px;font-weight:700;
   letter-spacing:.08em;padding:15px;cursor:pointer;transition:background .2s}
 .modal-send:hover{background:var(--sky-deep)}
+.modal-spir{display:block;text-align:center;text-decoration:none}
+.modal-later{display:block;width:100%;margin:10px 0 0;padding:8px;border:0;background:none;color:var(--gray);font-family:inherit;font-size:13px;text-decoration:underline;cursor:pointer}
+.modal-later:hover{color:var(--ink)}
 .modal-note{margin:14px 0 0;font-size:11.5px;color:var(--gray);line-height:1.8}
 
 /* ---------- FOOTER（5枚のLPと共通の #nft ブロック） ---------- */
@@ -1090,8 +1093,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div id="cmDone" hidden>
         <p class="modal-eyebrow">THANK YOU</p>
         <h3>送信しました。</h3>
-        <p class="modal-lead">1営業日以内に、担当からご連絡します。<br>お急ぎの場合は、そのままお電話でもご相談いただけます。</p>
-        <button type="button" class="modal-send" data-close>閉じる</button>
+        <p class="modal-lead"><span class="ph">1営業日以内に、</span><span class="ph">担当からご連絡します。</span><br><span class="ph">よろしければ、</span><span class="ph">このまま</span><span class="ph">面談の日程を</span><span class="ph">お選びください。</span></p>
+        <a class="modal-send modal-spir" href="https://app.spirinc.com/t/H_vQ01vClf0LmLgUwmVWY/as/XMn5n8Z_s_rK6GUlabUGi/confirm" target="_blank" rel="noopener">面談の日程を選ぶ&nbsp;→</a>
+        <button type="button" class="modal-later" data-close>あとで選ぶ（閉じる）</button>
       </div>
     </div>
   </div>
