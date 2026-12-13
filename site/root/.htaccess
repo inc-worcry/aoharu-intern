@@ -30,3 +30,11 @@ Header always set X-Accel-Expires "0" env=AOH_REDIR
 # 直アクセスで /business/img/〜 に来た場合は、上の転送ルールで先に aoharu-intern.com へ302される。
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteRule ^business/(img/.+|favicon\.svg|favicon\.ico|favicon-32\.png|favicon-192\.png|apple-touch-icon\.png|og\.png)$ /$1 [L]
+
+# HTMLは毎回サーバーに更新を確認させる（2026-12-13）
+# 見出しなどを直しても、ブラウザが古いページを出し続けることがあったため。変わっていなければ304で軽く返る。
+<IfModule mod_headers.c>
+<FilesMatch "\.html?$">
+  Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
