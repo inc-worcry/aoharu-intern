@@ -10,6 +10,11 @@ SetEnvIf Request_URI ".*" Ngx_Cache_AllCacheMode
   DirectoryIndex index.html
 </If>
 
+# llms.txt（AI向けの案内）を UTF-8 で返す。ファイル名限定なのでLPには影響しない
+<Files "llms.txt">
+ForceType "text/plain; charset=UTF-8"
+</Files>
+
 RewriteEngine On
 # https と www に統一（worcry.com のみ）
 RewriteCond %{HTTP_HOST} ^(www\.)?worcry\.com$ [NC]
