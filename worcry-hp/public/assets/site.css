@@ -729,3 +729,13 @@ main{flex:1 0 auto}
 /* お知らせ：Spotify の音声埋め込み */
 .prose .audio{margin:28px 0}
 .prose .audio iframe{display:block;width:100%;height:152px;border:0;border-radius:12px}
+/* よくある質問（2026-12-14） */
+.faq{border-top:1px solid var(--ink);margin:0}
+.faq-item{border-bottom:1px solid var(--rule);padding:30px 0}
+.faq dt{display:flex;gap:18px;align-items:baseline;font-weight:700;font-size:clamp(16px,1.35vw,19px);line-height:1.7;letter-spacing:.04em}
+.faq dd{display:flex;gap:18px;align-items:baseline;margin:14px 0 0;font-size:15px;line-height:2;color:var(--ink-soft)}
+.faq dd p{margin:0}
+.faq-q,.faq-a{flex:0 0 auto;width:1.1em;font-family:var(--en);font-weight:600;font-size:22px;line-height:1;letter-spacing:0}
+.faq-q{color:var(--sky)}
+.faq-a{color:var(--haru,#F7941D)}
+@media (max-width:640px){.faq-item{padding:24px 0}.faq dt,.faq dd{gap:12px}}
