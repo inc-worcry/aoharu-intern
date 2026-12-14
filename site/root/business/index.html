@@ -525,8 +525,7 @@ h1,h2,h3{text-wrap:balance}
   .cta{padding:16px 18px}
 }
 </style>
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
  "@context": "https://schema.org",
  "@graph": [
   {
@@ -573,7 +572,9 @@ h1,h2,h3{text-wrap:balance}
    "@type": "Service",
    "name": "長期インターン紹介",
    "serviceType": "長期インターン紹介",
-   "provider": { "@id": "https://aoharu-intern.com/#organization" },
+   "provider": {
+    "@id": "https://aoharu-intern.com/#organization"
+   },
    "areaServed": "JP",
    "description": "大学1・2年生を中心とした学生と企業をつなぐ長期インターンの紹介。早期から優秀な学生と接点を持ち、新卒の母集団形成につなげます。"
   },
@@ -581,7 +582,9 @@ h1,h2,h3{text-wrap:balance}
    "@type": "Service",
    "name": "新卒採用代行（RPO）",
    "serviceType": "新卒採用代行（RPO）",
-   "provider": { "@id": "https://aoharu-intern.com/#organization" },
+   "provider": {
+    "@id": "https://aoharu-intern.com/#organization"
+   },
    "areaServed": "JP",
    "description": "新卒採用の母集団形成から選考・内定フォローまでを支援・代行する採用支援サービス（RPO）。人事・人材業界経験のスペシャリストが伴走します。"
   },
@@ -589,17 +592,68 @@ h1,h2,h3{text-wrap:balance}
    "@type": "Service",
    "name": "超早期新卒採用支援（AOHARU 新卒）",
    "serviceType": "新卒採用支援",
-   "provider": { "@id": "https://aoharu-intern.com/#organization" },
+   "provider": {
+    "@id": "https://aoharu-intern.com/#organization"
+   },
    "areaServed": "JP",
    "description": "大学2年生の秋冬から学生との接点をつくり、3年夏インターン・本選考・内定承諾まで伴走する超早期の新卒採用支援。独自のLINEミニアプリで貴社だけのタレントプールを形成します。"
   },
   {
    "@type": "Service",
-   "name": "入社後オンボーディング",
-   "serviceType": "オンボーディング支援",
-   "provider": { "@id": "https://aoharu-intern.com/#organization" },
-   "areaServed": "JP",
-   "description": "内定者フォローと入社後の定着・立ち上がりを支援するオンボーディング。"
+   "name": "内定後の選び直し支援（AOHARU 新卒Re）",
+   "serviceType": "新卒採用支援",
+   "description": "内定を持つ大学4年生が、もう一度自分の言葉で進路を選び直すための支援。企業は内定を持つ学生とあらためて出会えます。",
+   "provider": {
+    "@id": "https://aoharu-intern.com/#organization"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "日本"
+   },
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "新卒採用を行う企業"
+   },
+   "url": "https://aoharu-intern.com/shinsotsu-re"
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://aoharu-intern.com/business#webpage",
+   "url": "https://aoharu-intern.com/business",
+   "name": "AOHARU｜企業向けサービス",
+   "description": "AOHARUは、株式会社WorCryが運営する新卒採用支援サービスです。大学1・2年生からの長期インターン紹介、超早期の新卒採用支援、新卒採用代行（RPO）を提供します。",
+   "isPartOf": {
+    "@id": "https://aoharu-intern.com/#website"
+   },
+   "about": {
+    "@id": "https://aoharu-intern.com/#organization"
+   },
+   "inLanguage": "ja",
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://aoharu-intern.com/og.png"
+   },
+   "breadcrumb": {
+    "@id": "https://aoharu-intern.com/business#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://aoharu-intern.com/business#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "AOHARU",
+     "item": "https://aoharu-intern.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "企業向けサービス",
+     "item": "https://aoharu-intern.com/business"
+    }
+   ]
   },
   {
    "@type": "FAQPage",
@@ -672,8 +726,7 @@ h1,h2,h3{text-wrap:balance}
    ]
   }
  ]
-}
-</script>
+}</script>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -742,7 +795,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <!-- CONCEPT -->
   <section class="frame concept" id="concept">
-    <div class="hd"><p class="hd-en">CONCEPT<b>_</b></p><p class="hd-ja">AOHARUとは</p></div>
+    <div class="hd"><p class="hd-en">CONCEPT<b>_</b></p><h2 class="hd-ja">AOHARUとは</h2></div>
     <div class="concept-grid">
       <div class="stack" aria-hidden="true">AO<br>HA<br><span class="r">RU</span></div>
       <div class="poem">
@@ -764,7 +817,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- ONE STORY：新卒タレントプール採用の世界観 -->
   <section class="frame journey" id="journey">
     <div class="jr-wrap">
-      <div class="hd"><p class="hd-en">ONE STORY<b>_</b></p><p class="hd-ja">4年間、つながり続ける</p></div>
+      <div class="hd"><p class="hd-en">ONE STORY<b>_</b></p><h2 class="hd-ja">4年間、つながり続ける</h2></div>
       <div class="jr-head">
         <h2><span class="ph">1年生で出会った人と、</span><br><span class="ph">4年生になっても、</span><br><span class="ph">つながっている。</span></h2>
         <div>
@@ -822,7 +875,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- SERVICE -->
   <section class="frame service" id="service">
     <div class="svc-wrap">
-      <div class="hd"><p class="hd-en">SERVICE<b>_</b></p><p class="hd-ja">AOHARUのサービス</p></div>
+      <div class="hd"><p class="hd-en">SERVICE<b>_</b></p><h2 class="hd-ja">AOHARUのサービス</h2></div>
 
       <p class="svc-lead">学年ごとに、ちょうどいい出会い方を。</p>
       <div class="svc-cols">
@@ -893,7 +946,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section class="frame column" id="voice">
     <div class="col-wrap">
       <div class="col-top">
-        <div class="hd"><p class="hd-en">VOICE<b>_</b></p><p class="hd-ja">はたらく人たちの、青春の記録</p></div>
+        <div class="hd"><p class="hd-en">VOICE<b>_</b></p><h2 class="hd-ja">はたらく人たちの、青春の記録</h2></div>
         <div class="col-tools">
           <div class="col-tabs" role="group" aria-label="カテゴリで絞り込む">
             <button class="col-tab" id="colTabAll" data-cat="all" aria-pressed="true">すべて</button>
@@ -979,7 +1032,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <!-- FAQ -->
   <section class="frame faq" id="faq" aria-label="よくある質問">
-    <div class="hd"><p class="hd-en">FAQ<b>_</b></p><p class="hd-ja">よくある質問</p></div>
+    <div class="hd"><p class="hd-en">FAQ<b>_</b></p><h2 class="hd-ja">よくある質問</h2></div>
     <div class="faq-list">
       <details open>
         <summary><span class="q">Q</span><span class="qt">AOHARUはどんなサービスですか？</span><span class="chev"></span></summary>
@@ -1018,7 +1071,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <!-- CONTACT -->
   <section class="frame contact" id="contact">
-    <div class="hd"><p class="hd-en" style="border-color:var(--white)">CONTACT</p><p class="hd-ja">お問い合わせ</p></div>
+    <div class="hd"><p class="hd-en" style="border-color:var(--white)">CONTACT</p><h2 class="hd-ja">お問い合わせ</h2></div>
     <h2><span class="ph">はじめの一歩は、</span><span class="ph">ここから。</span></h2>
     <div class="cta-row">
       <button type="button" class="cta co as-btn" id="openContact"><span><small>FOR COMPANY</small><b><span class="ph">話を</span><span class="ph">聞いてみる</span></b></span></button>
