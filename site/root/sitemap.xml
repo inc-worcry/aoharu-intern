@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://aoharu-intern.com/</loc><lastmod>2026-10-08</lastmod></url>
-<url><loc>https://aoharu-intern.com/student/</loc><lastmod>2026-10-08</lastmod></url>
-<url><loc>https://aoharu-intern.com/student/y1/</loc><lastmod>2026-10-13</lastmod></url>
-<url><loc>https://aoharu-intern.com/student/y2/</loc><lastmod>2026-10-13</lastmod></url>
-<url><loc>https://aoharu-intern.com/long-intern/</loc><lastmod>2026-10-08</lastmod></url>
-<url><loc>https://aoharu-intern.com/shinsotsu/</loc><lastmod>2026-10-08</lastmod></url>
-<url><loc>https://aoharu-intern.com/shinsotsu-re/</loc><lastmod>2026-10-08</lastmod></url>
+<url><loc>https://aoharu-intern.com/business</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://aoharu-intern.com/student</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://aoharu-intern.com/student/y1</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://aoharu-intern.com/student/y2</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://aoharu-intern.com/long-intern</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://aoharu-intern.com/shinsotsu</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://aoharu-intern.com/shinsotsu-re</loc><lastmod>2026-11-22</lastmod></url>
+<url><loc>https://aoharu-intern.com/rpo</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://aoharu-intern.com/for-students</loc><lastmod>2026-12-07</lastmod></url>
 </urlset>
