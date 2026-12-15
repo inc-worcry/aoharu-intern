@@ -3,6 +3,7 @@ name: GitHub Pages（確認用コピー・noindex）
 # inc-worcry.github.io/aoharu-intern/ は本番と同じ中身の「確認用コピー」。
 # Google に載って AI 検索の出典に使われていたため、Pages に出すコピーにだけ
 # noindex を入れ、canonical を外す（.github/scripts/pages_noindex.py）。
+# ただし pool/ は除外：aoharu-intern.com/pool が github.io を中継して表示している（本番の配信元を兼ねる）。
 #
 # - 本番（Xserver）への配信は deploy-xserver.yml / deploy-worcry-hp.yml がリポジトリのファイルを
 #   そのまま FTP で送る。このワークフローは本番に何もしない。

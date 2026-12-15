@@ -35,7 +35,7 @@
 ## SEO・メタ
 - **広告用LP（lis / meta / meta1 等）は `noindex, nofollow`**。自然流入LP（`/student/` 本体）のみ index ＋ self-canonical。
 - OGP画像・favicon・`og:url`・canonical を整備。構造化データ（FAQPage 等）は自然流入LPに付与。
-- `inc-worcry.github.io/aoharu-intern/`（確認用コピー）は `.github/workflows/pages.yml` が配信し、全HTMLに `noindex, nofollow` を入れて canonical を外す（2026-12-15〜）。リポジトリのファイルは書き換えないので本番には効かない。本番側の robots・canonical はこれまでどおり各LPに書く（LPに noindex を手で入れると本番も消える）。直下の `googlee3039d672b9d5373.html` は Search Console（github.io 側）の所有権確認用なので消さない。
+- `inc-worcry.github.io/aoharu-intern/`（確認用コピー）は `.github/workflows/pages.yml` が配信し、全HTMLに `noindex, nofollow` を入れて canonical を外す（2026-12-15〜）。**ただし `pool/` は除外**：aoharu-intern.com/pool は github.io を中継して表示しているため（本番の配信元を兼ねる）。ナビ側の中継先を新たに github.io にしたら、`pages_noindex.py` の `PROD_ORIGIN_DIRS` に足す。リポジトリのファイルは書き換えないので本番には効かない。本番側の robots・canonical はこれまでどおり各LPに書く（LPに noindex を手で入れると本番も消える）。直下の `googlee3039d672b9d5373.html` は Search Console（github.io 側）の所有権確認用なので消さない。
 
 ## デプロイ運用
 - デプロイが FTP タイムアウト（`Error: Timeout (control socket)`）で赤くなるのは異常ではない。該当 run で「**Re-run failed jobs**」を実行（数回必要なこともある）。

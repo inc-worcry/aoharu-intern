@@ -17,6 +17,11 @@ from pathlib import Path
 
 NOINDEX = '<meta name="robots" content="noindex, nofollow">'
 
+# github.io のコピーが本番の配信元を兼ねているフォルダ（触ると本番に noindex が付く）。
+# aoharu-intern.com/pool は Pages（inc-worcry.github.io/aoharu-intern/pool/）を中継して表示している
+# （2026-12-15 確認。ほかの aoharu-intern.com のパスは Xserver＝aoharu-intern.worcry.com を中継）。
+PROD_ORIGIN_DIRS = ('pool/',)
+
 HEAD_OPEN = re.compile(r'<head\b[^>]*>', re.I)
 HEAD_CLOSE = re.compile(r'</head\s*>', re.I)
 CANONICAL = re.compile(r'[ \t]*<link\b[^>]*\brel\s*=\s*["\']?canonical\b[^>]*>[ \t]*\r?\n?', re.I)
@@ -59,8 +64,12 @@ def main(src, dst):
         shutil.rmtree(dst)
     shutil.copytree(src, dst, ignore=ignore)
 
-    changed, untouched, bad = 0, [], []
+    changed, untouched, prod, bad = 0, [], [], []
     for f in sorted(dst.rglob('*.html')):
+        rel = f.relative_to(dst).as_posix()
+        if rel.startswith(PROD_ORIGIN_DIRS):
+            prod.append(rel)
+            continue
         # surrogateescape：UTF-8 以外のバイトが混じっていても、そのまま書き戻す
         text = f.read_bytes().decode('utf-8', errors='surrogateescape')
         out = add_noindex(text)
@@ -75,6 +84,8 @@ def main(src, dst):
     print(f'noindex を入れたHTML: {changed} 件')
     for p in untouched:
         print(f'<head> がないので触らないHTML: {p}')
+    for p in prod:
+        print(f'本番の配信元なので触らないHTML: {p}')
     if bad:
         for p in bad:
             print(f'::error::noindex の差し込みを確認できません: {p}')
