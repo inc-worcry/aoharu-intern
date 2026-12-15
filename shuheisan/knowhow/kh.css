@@ -1,0 +1,57 @@
+:root{--blue:#29ABE2;--orange:#F7941D;--ink:#2E2F3B;--gray:#5d6470;--cream:#F3F7F8;--pale:#E7F4FA;--line:#06C755;--red:#FE2C55;--purple:#9378CF}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--cream);color:var(--ink);font:500 16px/1.95 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.hd{position:sticky;top:0;z-index:40;background:rgba(243,247,248,.92);backdrop-filter:blur(8px)}
+.hd .in{max-width:760px;margin:0 auto;padding:0 20px;height:58px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:8px;background:var(--purple)}
+.brand b{font:900 15px/1.2 "Noto Sans JP"}
+.brand small{display:block;font:700 10px/1.2 "Noto Sans JP";color:var(--gray)}
+.back{font:700 13px/1 "Noto Sans JP";text-decoration:none;color:var(--gray)}
+.rough{max-width:760px;margin:12px auto 0;padding:0 20px;font:500 12px/1.6 "Noto Sans JP";color:#9a937f}
+article{max-width:760px;margin:0 auto;padding:20px 20px 120px}
+.eye{border-radius:18px;overflow:hidden;aspect-ratio:16/9;background:#000}
+.eye img{width:100%;height:100%;object-fit:cover;object-position:top}
+.cat{display:inline-block;margin-top:22px;font:700 11px/1 "Noto Sans JP";color:#fff;background:var(--blue);padding:6px 8px;border-radius:3px}
+.cat.o{background:var(--orange)}
+h1{font:900 clamp(24px,6.4vw,34px)/1.5 "Noto Sans JP";margin:12px 0 18px}
+.by{display:flex;align-items:center;gap:10px;font:700 13px/1.4 "Noto Sans JP";color:var(--gray);padding-bottom:22px;border-bottom:1px solid #e3dccb}
+.by img{width:34px;height:34px;border-radius:8px;background:var(--purple)}
+h2{font:900 21px/1.5 "Noto Sans JP";margin:46px 0 14px;padding-left:14px;border-left:6px solid var(--blue)}
+p{margin:0 0 16px}
+.sum{background:#fff;border-radius:16px;padding:20px 22px;margin:26px 0 0}
+.sum b{display:block;font:700 16px/1 "Barlow Condensed";color:var(--blue);margin-bottom:10px;letter-spacing:.02em}
+.sum ul{margin:0;padding-left:1.2em}
+.vs{display:grid;gap:14px;margin:8px 0 10px}
+.ans{border-radius:16px;padding:18px 20px;background:#fff;position:relative}
+.ans .sc{font:700 30px/1 "Barlow Condensed";display:block;margin-bottom:8px}
+.ans.ng .sc{color:#9aa1a9}
+.ans.ok{box-shadow:0 0 0 3px var(--orange)}
+.ans.ok .sc{color:var(--orange)}
+.ans q{display:block;font:700 15px/1.85 "Noto Sans JP"}
+.ans q::before,.ans q::after{content:""}
+.ans small{display:block;margin-top:10px;font:500 13px/1.7 "Noto Sans JP";color:var(--gray)}
+.kata{list-style:none;counter-reset:k;padding:0;margin:8px 0 10px;display:grid;gap:10px}
+.kata li{counter-increment:k;background:#fff;border-radius:14px;padding:14px 16px 14px 60px;position:relative;font:500 15px/1.7 "Noto Sans JP"}
+.kata li::before{content:counter(k,decimal-leading-zero);position:absolute;left:16px;top:13px;font:700 22px/1 "Barlow Condensed";color:var(--blue)}
+.kata li b{display:block;font:900 16px/1.5 "Noto Sans JP"}
+.say{display:flex;gap:12px;align-items:flex-start;margin:30px 0}
+.say img{width:52px;height:52px;border-radius:10px;background:var(--purple);flex:none}
+.say .who{display:block;font:900 12px/1.4 "Noto Sans JP";color:var(--blue);margin-bottom:6px}
+.say p{margin:0;flex:1;background:#fff;border-left:5px solid var(--orange);border-radius:4px 16px 16px 4px;padding:14px 16px;font:700 15px/1.8 "Noto Sans JP"}
+.lock{margin-top:50px;background:var(--blue);color:#fff;border-radius:24px;padding:28px 22px;position:relative;overflow:hidden}
+.lock b{display:block;font:900 22px/1.5 "Noto Sans JP";margin-bottom:10px}
+.lock p{font:500 14px/1.8 "Noto Sans JP"}
+.lock .shu{position:absolute;right:18px;top:18px;width:84px;border-radius:12px;background:#fff}
+.lock b{padding-right:96px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;height:58px;padding:0 20px;border-radius:12px;background:#fff;color:#04913f;text-decoration:none;font:900 16px/1 "Noto Sans JP";box-shadow:0 5px 0 #1b7fab;max-width:420px;position:relative;z-index:1;white-space:nowrap}
+.btn .lg{font:900 11px/1 "Noto Sans JP";background:var(--line);color:#fff;padding:4px 5px;border-radius:4px}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.next{margin-top:40px;font:700 14px/1.6 "Noto Sans JP"}
+.next a{color:var(--blue)}
+.cta{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(243,247,248,.96) 32%)}
+.cta .btn{background:var(--line);color:#fff;box-shadow:0 5px 0 #04913f;max-width:520px;margin:0 auto}
+.cta .btn .lg{background:#fff;color:var(--line)}
+@media (min-width:760px){.vs{grid-template-columns:1fr 1fr}.lock{padding:36px 40px}.lock .shu{width:104px}}
