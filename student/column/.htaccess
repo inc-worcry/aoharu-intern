@@ -1,0 +1,17 @@
+# /student/column/<記事> を末尾スラッシュなしで配信する（2026-12-21）
+# aoharu-intern.com（AWS）は末尾スラッシュを外して中継してくる。ディレクトリのままだと Apache が末尾にスラッシュを付けて
+# aoharu-intern.worcry.com へ転送し、ルートの .htaccess の301で aoharu-intern.com に戻されて無限ループになる。
+# このフォルダの中だけ Apache の自動スラッシュ転送を止め、記事フォルダの index.html に内部で付け替える（転送ではない）。
+DirectorySlash Off
+RewriteEngine On
+
+# 旧ドメインへの直アクセス（AWSが付ける X-Amzn-Trace-Id がない）は新ドメインへ301。ルートの .htaccess と同じ条件
+# （このフォルダに .htaccess を置くとルートの転送ルールが効かなくなるため、ここにも書く）
+RewriteCond %{HTTP_HOST} ^aoharu-intern\.worcry\.com$ [NC]
+RewriteCond %{HTTP:X-Amzn-Trace-Id} ^$
+RewriteRule ^([^/]+?)(/index\.html|/)?$ https://aoharu-intern.com/student/column/$1 [R=301,L,E=AOH_REDIR:1]
+
+# AWS経由は記事フォルダの index.html を返す
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteCond %{REQUEST_FILENAME}/index.html -f
+RewriteRule ^([^/]+)/?$ $1/index.html [L]
