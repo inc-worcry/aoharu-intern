@@ -816,6 +816,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 .isrch-grid b{color:#233A63}
 .isrch-grid .sub{display:block;color:#5B6473;font-size:.85rem;margin-top:5px;line-height:1.6;text-wrap:balance}
 .isrch + .fv-carousel{margin-top:0}
+.isrch-cta{margin-top:20px;text-align:center}
 @media(max-width:640px){.isrch-grid{grid-template-columns:1fr}}
 @media(min-width:641px){.isrch-grid .m b{white-space:nowrap}}
 @media(min-width:940px){.carousel{justify-content:safe center;padding-left:22px;scroll-padding-left:22px}}
@@ -829,6 +830,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <li><span class="m"><b>自分に合った職種・仕事</b>が見つかる</span><span class="sub">営業だけじゃなく、SNS運用／マーケ／企画／広報 など</span></li>
     <li><span class="m"><b>大学1・2年生の今から</b>、何を準備すればいいかを一緒に整理</span><span class="sub">就活を見据えた逆算で</span></li>
   </ul>
+  <div class="isrch-cta"><a class="cta" href="https://s.lmes.jp/landing-qr/2008019424-482x88yd?uLand=xfvRyj" data-cta="mid-intent"><span class="cta-main"><span class="lbadge">LINE</span>話を聞いてみる</span><small>無料・登録1分／面談は希望者だけ</small></a></div>
 </div></section>
 
 <!-- ======================= FV CAROUSEL (sample) ======================= -->
@@ -997,7 +999,7 @@ document.addEventListener('click', function(e){
 <script>
 (function(){
   document.querySelectorAll('a.cta[data-cta]').forEach(function(a){
-    if(!/^(hero|mid|closing)$/.test(a.getAttribute('data-cta'))) return;
+    if(!/^(hero|mid|mid-intent|closing)$/.test(a.getAttribute('data-cta'))) return;
     var s=document.createElement('small');
     s.className='cta-steps';
     s.textContent='「許可する」→「追加」の2タップで完了';
