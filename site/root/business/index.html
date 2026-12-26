@@ -533,7 +533,7 @@ h1,h2,h3{text-wrap:balance}
 .nt .hd .hd-ja{letter-spacing:.08em;font-size:14px}
 .nt .col-all{color:var(--ink);border-color:var(--ink)}
 .nt .col-all:hover{background:var(--ink);color:var(--white)}
-.nt-list{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,56px)}
+.nt-list{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,4.6vw,64px) clamp(28px,4vw,56px)}
 .nt-c{display:block;text-decoration:none;color:var(--ink);min-width:0}
 .nt-ph{aspect-ratio:1200/630;overflow:hidden;background:var(--sky-pale)}
 .nt-ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s}
@@ -543,7 +543,7 @@ h1,h2,h3{text-wrap:balance}
 .nt-c h3 span{display:block}
 .nt-c:hover h3{color:var(--sky-deep)}
 .nt-lead{margin:10px 0 0;font-size:14px;line-height:1.9;color:var(--ink-soft)}
-@media (max-width:760px){.nt{padding:44px 20px}.nt-list{grid-template-columns:1fr;gap:36px}.nt-cat{margin-top:14px}.nt-c h3{font-size:17px}.nt .hd .hd-ja{font-size:13px;letter-spacing:.04em}}
+@media (max-width:760px){.nt{padding:44px 20px}.nt-list{grid-template-columns:1fr;gap:24px}.nt-cat{margin-top:14px}.nt-c h3{font-size:17px}.nt-c+.nt-c{display:grid;grid-template-columns:128px 1fr;gap:16px;align-items:start;border-top:1px solid #DDE3E7;padding-top:24px}.nt-c+.nt-c .nt-cat{margin:0;font-size:11px}.nt-c+.nt-c h3{margin-top:2px;font-size:15px;line-height:1.55}.nt-c+.nt-c h3 span{display:inline}.nt-c+.nt-c .nt-lead{display:none}.nt .hd .hd-ja{font-size:13px;letter-spacing:.04em}}
 @media (hover:none){.nt-c:hover img{transform:none}}
 </style>
 <script type="application/ld+json">{
@@ -957,17 +957,37 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a class="col-all" href="https://aoharu-intern.com/netsurui" target="_blank" rel="noopener">すべて読む</a>
       </div>
       <div class="nt-list">
-        <a class="nt-c" href="https://aoharu-intern.com/netsurui/29sotsu.html" target="_blank" rel="noopener">
-          <div class="nt-ph"><img src="https://aoharu-intern.com/netsurui/og/29sotsu.jpg" alt="" width="1200" height="630" loading="lazy"></div>
-          <p class="nt-cat">データ・時事／就活ルール</p>
-          <h3><span>29卒採用、企業はいつから動く？</span><span>新ガイドラインで変わった日程と準備</span></h3>
-          <p class="nt-lead">選考は2028年3月から、正式な内定は7月から。28卒との違いと、いまから始める準備を月ごとにまとめました。</p>
+        <a class="nt-c" href="https://aoharu-intern.com/netsurui/hitori-jinji.html" target="_blank" rel="noopener">
+          <div class="nt-ph"><img src="https://aoharu-intern.com/netsurui/og/hitori-jinji.jpg" alt="" width="1200" height="630" loading="lazy"></div>
+          <div class="nt-tx">
+            <p class="nt-cat">ノウハウ／採用体制</p>
+            <h3><span>ひとり人事の新卒採用、何から外に出す？</span><span>頼む順番と、渡す前の準備</span></h3>
+            <p class="nt-lead">最初に渡すのは日程調整。外に出す4つの順番と、1枚にまとめておくことを紹介します。</p>
+          </div>
+        </a>
+        <a class="nt-c" href="https://aoharu-intern.com/netsurui/intern-hiyou.html" target="_blank" rel="noopener">
+          <div class="nt-ph"><img src="https://aoharu-intern.com/netsurui/og/intern-hiyou.jpg" alt="" width="1200" height="630" loading="lazy"></div>
+          <div class="nt-tx">
+            <p class="nt-cat">ノウハウ／インターン採用</p>
+            <h3><span>長期インターンの採用費用はいくら？</span><span>掲載・紹介・スカウトの違い</span></h3>
+            <p class="nt-lead">学生を集める費用と、毎月の給与。2つに分けて、総額の出し方と見積もりで聞くことをまとめました。</p>
+          </div>
         </a>
         <a class="nt-c" href="https://aoharu-intern.com/netsurui/rpo-erabikata.html" target="_blank" rel="noopener">
           <div class="nt-ph"><img src="https://aoharu-intern.com/netsurui/og/rpo-erabikata.jpg" alt="" width="1200" height="630" loading="lazy"></div>
-          <p class="nt-cat">ノウハウ／採用体制</p>
-          <h3><span>新卒採用のRPOはどう選ぶ？</span><span>頼める業務と、頼まないほうがいい業務</span></h3>
-          <p class="nt-lead">日程調整は頼む。合否は社内で決める。採用の仕事を3つに分けて、契約の前に聞くことまで整理しました。</p>
+          <div class="nt-tx">
+            <p class="nt-cat">ノウハウ／採用体制</p>
+            <h3><span>新卒採用のRPOはどう選ぶ？</span><span>頼める業務と、頼まないほうがいい業務</span></h3>
+            <p class="nt-lead">日程調整は頼む。合否は社内で決める。採用の仕事を3つに分けて、契約の前に聞くことまで整理しました。</p>
+          </div>
+        </a>
+        <a class="nt-c" href="https://aoharu-intern.com/netsurui/29sotsu.html" target="_blank" rel="noopener">
+          <div class="nt-ph"><img src="https://aoharu-intern.com/netsurui/og/29sotsu.jpg" alt="" width="1200" height="630" loading="lazy"></div>
+          <div class="nt-tx">
+            <p class="nt-cat">データ・時事／就活ルール</p>
+            <h3><span>29卒採用、企業はいつから動く？</span><span>新ガイドラインで変わった日程と準備</span></h3>
+            <p class="nt-lead">選考は2028年3月から、正式な内定は7月から。28卒との違いと、いまから始める準備を月ごとにまとめました。</p>
+          </div>
         </a>
       </div>
     </div>
