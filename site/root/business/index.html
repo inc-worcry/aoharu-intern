@@ -525,26 +525,23 @@ h1,h2,h3{text-wrap:balance}
   .cta{padding:16px 18px}
 }
 /* ---------- 熱涙（企業向けメディア） ---------- */
-.nt{background:var(--white);padding:clamp(64px,8vw,104px) clamp(20px,5vw,80px)}
-.nt .col-top{border-bottom-color:#DDE3E7}
+.nt{background:var(--white);padding:clamp(40px,4.4vw,60px) clamp(20px,5vw,80px)}
+.nt .col-top{border-bottom-color:#DDE3E7;margin-bottom:28px}
 .nt .hd{text-align:left;margin:0}
 .nt .nt-logo{margin:0;font-size:0;line-height:0}
-.nt .nt-logo svg{height:clamp(58px,6.4vw,84px);width:auto;display:block}
-.nt .hd .hd-ja{letter-spacing:.08em;font-size:14px}
+.nt .nt-logo svg{height:clamp(44px,4vw,54px);width:auto;display:block}
+.nt .hd .hd-ja{letter-spacing:.06em;font-size:13px}
 .nt .col-all{color:var(--ink);border-color:var(--ink)}
 .nt .col-all:hover{background:var(--ink);color:var(--white)}
-.nt-list{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,4.6vw,64px) clamp(28px,4vw,56px)}
+.nt-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
 .nt-c{display:block;text-decoration:none;color:var(--ink);min-width:0}
-.nt-ph{aspect-ratio:1200/630;overflow:hidden;background:var(--sky-pale)}
-.nt-ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s}
-.nt-c:hover img{transform:scale(1.03)}
-.nt-cat{margin:20px 0 0;font-size:12px;font-weight:700;color:var(--ink-soft)}
-.nt-c h3{margin:8px 0 0;font-size:clamp(18px,1.9vw,23px);font-weight:700;line-height:1.6;letter-spacing:0}
-.nt-c h3 span{display:block}
+.nt-c img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 30%;display:block}
+.nt-cat{margin:12px 0 0;font-size:11.5px;font-weight:500;color:var(--ink-soft)}
+.nt-c h3{margin:4px 0 0;font-size:15px;font-weight:700;line-height:1.65;letter-spacing:0}
 .nt-c:hover h3{color:var(--sky-deep)}
-.nt-lead{margin:10px 0 0;font-size:14px;line-height:1.9;color:var(--ink-soft)}
-@media (max-width:760px){.nt{padding:44px 20px}.nt-list{grid-template-columns:1fr;gap:24px}.nt-cat{margin-top:14px}.nt-c h3{font-size:17px}.nt-c+.nt-c{display:grid;grid-template-columns:128px 1fr;gap:16px;align-items:start;border-top:1px solid #DDE3E7;padding-top:24px}.nt-c+.nt-c .nt-cat{margin:0;font-size:11px}.nt-c+.nt-c h3{margin-top:2px;font-size:15px;line-height:1.55}.nt-c+.nt-c h3 span{display:inline}.nt-c+.nt-c .nt-lead{display:none}.nt .hd .hd-ja{font-size:13px;letter-spacing:.04em}}
-@media (hover:none){.nt-c:hover img{transform:none}}
+@media (max-width:900px){.nt .col-top{flex-direction:row;flex-wrap:nowrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:20px}.nt .col-all{flex:none;padding:8px 12px;font-size:12px}.nt-list{grid-template-columns:1fr 1fr;gap:20px 24px}.nt-c{display:grid;grid-template-columns:38% 1fr;gap:14px;align-items:start}.nt-cat{margin:0;font-size:11px}.nt-c h3{margin-top:2px;font-size:14px;line-height:1.6}}
+@media (max-width:600px){.nt{padding:32px 20px 20px}.nt .col-top{margin-bottom:0}.nt .hd .hd-ja{font-size:12px;letter-spacing:.02em}.nt-list{grid-template-columns:1fr;gap:0}.nt-c{padding:14px 0;border-top:1px solid #DDE3E7}.nt-c:first-child{border:0}}
+/* /熱涙の欄 */
 </style>
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -958,35 +955,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <div class="nt-list">
         <a class="nt-c" href="https://aoharu-intern.com/netsurui/hitori-jinji.html" target="_blank" rel="noopener">
-          <div class="nt-ph"><img src="https://aoharu-intern.com/netsurui/og/hitori-jinji.jpg" alt="" width="1200" height="630" loading="lazy"></div>
+          <img src="https://aoharu-intern.com/netsurui/img/desk.jpg" alt="" width="540" height="360" loading="lazy">
           <div class="nt-tx">
             <p class="nt-cat">ノウハウ／採用体制</p>
-            <h3><span>ひとり人事の新卒採用、何から外に出す？</span><span>頼む順番と、渡す前の準備</span></h3>
-            <p class="nt-lead">最初に渡すのは日程調整。外に出す4つの順番と、1枚にまとめておくことを紹介します。</p>
+            <h3><span>ひとり人事の新卒採用、何から外に出す？</span> <span>頼む順番と、渡す前の準備</span></h3>
           </div>
         </a>
         <a class="nt-c" href="https://aoharu-intern.com/netsurui/intern-hiyou.html" target="_blank" rel="noopener">
-          <div class="nt-ph"><img src="https://aoharu-intern.com/netsurui/og/intern-hiyou.jpg" alt="" width="1200" height="630" loading="lazy"></div>
+          <img src="https://aoharu-intern.com/netsurui/img/sticky.jpg" alt="" width="540" height="360" loading="lazy">
           <div class="nt-tx">
             <p class="nt-cat">ノウハウ／インターン採用</p>
-            <h3><span>長期インターンの採用費用はいくら？</span><span>掲載・紹介・スカウトの違い</span></h3>
-            <p class="nt-lead">学生を集める費用と、毎月の給与。2つに分けて、総額の出し方と見積もりで聞くことをまとめました。</p>
+            <h3><span>長期インターンの採用費用はいくら？</span> <span>掲載・紹介・スカウトの違い</span></h3>
           </div>
         </a>
         <a class="nt-c" href="https://aoharu-intern.com/netsurui/rpo-erabikata.html" target="_blank" rel="noopener">
-          <div class="nt-ph"><img src="https://aoharu-intern.com/netsurui/og/rpo-erabikata.jpg" alt="" width="1200" height="630" loading="lazy"></div>
+          <img src="https://aoharu-intern.com/netsurui/img/suit.jpg" alt="" width="540" height="360" loading="lazy">
           <div class="nt-tx">
             <p class="nt-cat">ノウハウ／採用体制</p>
-            <h3><span>新卒採用のRPOはどう選ぶ？</span><span>頼める業務と、頼まないほうがいい業務</span></h3>
-            <p class="nt-lead">日程調整は頼む。合否は社内で決める。採用の仕事を3つに分けて、契約の前に聞くことまで整理しました。</p>
+            <h3><span>新卒採用のRPOはどう選ぶ？</span> <span>頼める業務と、頼まないほうがいい業務</span></h3>
           </div>
         </a>
         <a class="nt-c" href="https://aoharu-intern.com/netsurui/29sotsu.html" target="_blank" rel="noopener">
-          <div class="nt-ph"><img src="https://aoharu-intern.com/netsurui/og/29sotsu.jpg" alt="" width="1200" height="630" loading="lazy"></div>
+          <img src="https://aoharu-intern.com/netsurui/img/suzuki.jpg" alt="" width="540" height="360" loading="lazy">
           <div class="nt-tx">
             <p class="nt-cat">データ・時事／就活ルール</p>
-            <h3><span>29卒採用、企業はいつから動く？</span><span>新ガイドラインで変わった日程と準備</span></h3>
-            <p class="nt-lead">選考は2028年3月から、正式な内定は7月から。28卒との違いと、いまから始める準備を月ごとにまとめました。</p>
+            <h3><span>29卒採用、企業はいつから動く？</span> <span>新ガイドラインで変わった日程と準備</span></h3>
           </div>
         </a>
       </div>

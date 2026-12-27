@@ -47,6 +47,12 @@ WorCry（ワークライ）は、Work（はたらく）とCry（涙）を合わ�
 
 ## 発信
 
+- [熱涙](https://aoharu-intern.com/netsurui): 新卒採用に本気で向き合う人のためのメディア。採用の日程や体制づくりのノウハウと、企業の事例を掲載
+  - [企業事例](https://aoharu-intern.com/netsurui#case): ユーラステクノ株式会社、株式会社ヌーヴェルテック、株式会社しごとばの採用事例
+  - [新卒採用のRPOの選び方](https://aoharu-intern.com/netsurui/rpo-erabikata.html)
+  - [ひとり人事が業務を外に出す順番](https://aoharu-intern.com/netsurui/hitori-jinji.html)
+  - [長期インターンの採用費用](https://aoharu-intern.com/netsurui/intern-hiyou.html)
+  - [29卒採用の日程と準備](https://aoharu-intern.com/netsurui/29sotsu.html)
 - [YouTube「【公式】AOHARU / 株式会社WorCry」](https://www.youtube.com/@aoharu-worcry): 人事の方と大学生に向けて「これからの新卒採用」を発信
 - [note](https://note.com/worcry)
 - [採用情報（Wantedly）](https://www.wantedly.com/companies/company_9004359/projects)
