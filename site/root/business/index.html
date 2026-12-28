@@ -1297,6 +1297,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   modal.addEventListener('click', (e) => { if (e.target.closest('[data-close]')) setModal(false); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !modal.hidden) setModal(false); });
 
+  // 熱涙（/netsurui）の「相談する」から来たとき：フォームを直接開き、熱涙からの問い合わせだと分かるように記録する（2026-12-28）
+  const q = new URLSearchParams(location.search);
+  if (q.get('from') === 'netsurui') {
+    const cf = document.getElementById('contactForm');
+    const page = (q.get('p') || '').replace(/[^\w-]/g, '').slice(0, 40);
+    cf.elements['_form'].value = 'AOHARUサービスサイト／熱涙';
+    const add = { utm_source: 'aoharu_netsurui', utm_medium: 'media', landing_page: '/netsurui' + (page && page !== 'index' ? '/' + page + '.html' : ''), referrer: document.referrer };
+    Object.keys(add).forEach((k) => { const i = document.createElement('input'); i.type = 'hidden'; i.name = k; i.defaultValue = add[k]; cf.appendChild(i); });
+    cf.elements['_form'].defaultValue = 'AOHARUサービスサイト／熱涙';
+    setModal(true);
+  }
+
   document.getElementById('contactForm').addEventListener('submit', (e) => {
     e.preventDefault();
     const form = e.currentTarget;
