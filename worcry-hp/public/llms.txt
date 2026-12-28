@@ -1,6 +1,6 @@
 # 株式会社WorCry（ワークライ）
 
-> 株式会社WorCry（ワークライ）は、大学1年生との出会いから入社後の活躍まで伴走する新卒採用支援「AOHARU」を運営する、東京都渋谷区の会社です。長期インターン紹介、新卒紹介、入社後のオンボーディング、採用代行（RPO）を提供しています。有料職業紹介事業 許可番号 13-ユ-318668。
+> 株式会社WorCry（ワークライ）は、大学1年生との出会いから入社後の活躍まで伴走する新卒採用支援「AOHARU」を運営する、東京都渋谷区の会社です。長期インターン紹介（AOHARU インターン）、新卒紹介（AOHARU 新卒）、採用代行（AOHARU RPO）を提供しています。有料職業紹介事業 許可番号 13-ユ-318668。
 
 WorCry（ワークライ）は、Work（はたらく）とCry（涙）を合わせた社名です。涙が流れるほど本気になれる仕事を、一人でも多くの人に。その想いから、2024年12月に渋谷で創業しました。
 
@@ -11,7 +11,7 @@ WorCry（ワークライ）は、Work（はたらく）とCry（涙）を合わ�
 - 代表者：代表取締役 CEO 鈴木 脩平
 - 設立：2024年12月3日
 - 資本金：500万円
-- 事業内容：新卒採用支援「AOHARU」の運営（長期インターン紹介、新卒紹介、入社後のオンボーディング、採用代行）
+- 事業内容：新卒採用支援「AOHARU」の運営（長期インターン紹介、新卒紹介、採用代行）
 - 許可番号：有料職業紹介事業 13-ユ-318668
 - お問い合わせ：https://www.worcry.com/contact/ ／ saiyou@worcry.com
 
@@ -50,6 +50,7 @@ WorCry（ワークライ）は、Work（はたらく）とCry（涙）を合わ�
 - [熱涙](https://aoharu-intern.com/netsurui): 新卒採用に本気で向き合う人のためのメディア。採用の日程や体制づくりのノウハウと、企業の事例を掲載
   - [企業事例](https://aoharu-intern.com/netsurui#case): ユーラステクノ株式会社、株式会社ヌーヴェルテック、株式会社しごとばの採用事例
   - [新卒採用のRPOの選び方](https://aoharu-intern.com/netsurui/rpo-erabikata.html)
+  - [大学2年生と接点を持つと何が変わるか](https://aoharu-intern.com/netsurui/2nensei.html)
   - [ひとり人事が業務を外に出す順番](https://aoharu-intern.com/netsurui/hitori-jinji.html)
   - [長期インターンの採用費用](https://aoharu-intern.com/netsurui/intern-hiyou.html)
   - [29卒採用の日程と準備](https://aoharu-intern.com/netsurui/29sotsu.html)
