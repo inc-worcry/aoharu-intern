@@ -52,6 +52,7 @@ WorCry（ワークライ）は、Work（はたらく）とCry（涙）を合わ�
   - [新卒採用のRPOの選び方](https://aoharu-intern.com/netsurui/rpo-erabikata.html)
   - [大学2年生と接点を持つと何が変わるか](https://aoharu-intern.com/netsurui/2nensei.html)
   - [ひとり人事が業務を外に出す順番](https://aoharu-intern.com/netsurui/hitori-jinji.html)
+  - [AOHARU インターンの特徴（大学1・2年生だけを、全員と面談してから紹介）](https://aoharu-intern.com/netsurui/aoharu-intern.html)
   - [長期インターンの紹介会社の選び方・成果報酬型の仕組み](https://aoharu-intern.com/netsurui/shokai-erabi.html)
   - [大学1・2年生を長期インターンで採用する手順](https://aoharu-intern.com/netsurui/intern-saiyo.html)
   - [中小・ベンチャーが新卒の学生に早く出会う5つの方法](https://aoharu-intern.com/netsurui/hayaku-deau.html)
