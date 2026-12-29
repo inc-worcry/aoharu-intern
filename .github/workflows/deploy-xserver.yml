@@ -1,5 +1,6 @@
 name: Deploy to Xserver (FTP)
 
+# FTPが一時的にタイムアウトしたら、この行の日付を変えて push すれば再実行される。（最終再実行：2026-12-29 netsurui）
 on:
   push:
     branches: [ main ]
